@@ -1,73 +1,111 @@
-<h1 align="center">Hi 👋, I'm Zaheer Khan (zaheerzk)</h1>
-<!-- <p align="center"><img src="https://github.com/Zaheer-zk/Zaheer-zk/blob/master/demo.gif" align="center" alt="Geek GIF" /></p> -->
-<h3 align="center"> I am a self-taught developer who loves building products from scratch. From brainstorming and designing coding to marketing I love every bit of it</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zaheer-zk&label=Profile%20views&color=0e75b6&style=flat" alt="zaheer-zk" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=Zaheer%20Khan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20web%20developer&descAlignY=60&descSize=16" alt="Zaheer Khan — full-stack web developer" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=zaheer-zk" alt="zaheer-zk" /></a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2563EB&center=true&vCenter=true&width=640&lines=Building+products+from+scratch;JavaScript+%26+TypeScript+developer;React+%C2%B7+Next.js+%C2%B7+Node.js;Learning+mobile+%26+cloud+development" alt="Building products from scratch; JavaScript and TypeScript developer; React, Next.js and Node.js; learning mobile and cloud development" />
 
-<p align="left"> <a href="https://twitter.com/zaheer__zk" target="blank"><img src="https://img.shields.io/twitter/follow/zaheer__zk?logo=twitter&style=for-the-badge" alt="zaheer__zk" /></a> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge)](https://zaheer-zk.github.io/Advanced-porfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/zaheerkhan040/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/zkeditofficial)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khanzaheersami@gmail.com)
 
-- 🔭 I’m currently working on **Creative Project**
+![Profile views](https://komarev.com/ghpvc/?username=Zaheer-zk&label=Profile%20views&color=2563eb&style=flat)
+![GitHub followers](https://img.shields.io/github/followers/Zaheer-zk?label=Followers&style=social)
 
-- 🌱 I’m currently learning **Mobile and Cloud Development**
+</div>
 
-- 👯 I’m looking to collaborate on **Web Application Development**
+---
 
-- 🤝 I’m looking for help with **Problem Solving**
+## 👋 About me
 
-- 👨‍💻 All of my projects are available at [https://zaheer-zk.github.io/Advanced-porfolio/](https://zaheer-zk.github.io/Advanced-porfolio/)
+I'm a self-taught developer based in **Abu Dhabi** who loves building products from scratch — from brainstorming and designing, through coding, to marketing. I enjoy every bit of it, and I'm always expanding my knowledge. JavaScript runs in my veins. ⚡
 
-- 💬 Ask me about **Web Development (Full Stack)**
+- 🔭 I'm currently working on a **creative project**
+- 🌱 I'm currently learning **mobile and cloud development**
+- 👯 I'm looking to collaborate on **web application development**
+- 🤝 I'm keen to connect over **problem solving**
+- 💬 Ask me about **full-stack web development**
+- 👨‍💻 My projects are available at **[zaheer-zk.github.io/Advanced-porfolio](https://zaheer-zk.github.io/Advanced-porfolio/)**
+- 📫 Reach me at **khanzaheersami@gmail.com**
+- ⚡ Fun fact: **avid learner**
 
-- 📫 How to reach me **khanzaheersami@gmail.com**
+## 🛠️ Tech stack
 
-- ⚡ Fun fact **Avid Learner**
+**Frontend**
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/zaheer-zk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="zaheer-zk" height="30" width="40" /></a>
-<a href="https://dev.to/codxzaheer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="codxzaheer" height="30" width="40" /></a>
-<a href="https://twitter.com/zkeditofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="zkeditofficial" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/zaheerkhan040/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="zaheerkhan040/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/17306173/zaheer-khan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="zaheer-khan" height="30" width="40" /></a>
-<a href="https://codesandbox.com/zaheer-zk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="zaheer-zk" height="30" width="40" /></a>
-<a href="https://kaggle.com/zaheerzk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="zaheerzk" height="30" width="40" /></a>
-<a href="https://fb.com/zafsshekhans.khanza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="zafsshekhans.khanza" height="30" width="40" /></a>
-<a href="https://instagram.com/zaheer__zk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="zaheer__zk" height="30" width="40" /></a>
-<a href="https://dribbble.com/zaheerzk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="zaheerzk" height="30" width="40" /></a>
-<a href="https://hashnode.com/@zaheerzk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@zaheerzk" height="30" width="40" /></a>
-<a href="https://medium.com/@zaheerzk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@zaheerzk" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/codxzaheer" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="codxzaheer" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/zaheerkhan01040" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="zaheerkhan01040" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/zaheerkhan01040" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="zaheerkhan01040" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/zaheerkhan01040" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="zaheerkhan01040" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@zaheerkhan01040" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@zaheerkhan01040" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/codxzaheer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="codxzaheer" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/zaheerzk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="zaheerzk" height="30" width="40" /></a>
-</p>
+**Backend and data**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/zaheerzk"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="zaheerzk" /></a></p><br><br>
+**Tools and workflow**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=zaheer-zk&show_icons=true&locale=en&layout=compact" alt="zaheer-zk" /></p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=zaheer-zk&show_icons=true&locale=en" alt="zaheer-zk" /></p>
+<sub>Also in my toolkit: C, C++, Mocha, Heroku and Photoshop.</sub>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zaheer-zk&" alt="zaheer-zk" /></p>
+## 🚀 Featured projects
 
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[Jaanch](https://github.com/Zaheer-zk/JAANCH-WE_MOVE_INDIA)** | A pre-submission validation layer for Indian government claims, moving the verdict to before you file | TypeScript |
+| **[Apni Kirana Store](https://github.com/Zaheer-zk/apni-kirana-store)** | A hyperlocal delivery platform for kirana, grocery and pharmacy stores in South Asia | TypeScript, Next.js, React Native, Node.js |
+| **[Advanced Portfolio](https://github.com/Zaheer-zk/Advanced-porfolio)** | My portfolio website — [view it live](https://zaheer-zk.github.io/Advanced-porfolio/) | CSS |
+| **[Data Structures and Algorithms](https://github.com/Zaheer-zk/Data-Structure-Algorithm)** | Data structures and algorithms, practised and documented in code | JavaScript |
+| **[Learn by Doing React](https://github.com/Zaheer-zk/Learn-by-doing-React)** | Learning React by building, one project at a time | JavaScript |
+| **[Interview Ready Checklist](https://github.com/Zaheer-zk/Interview_Ready_Checklist)** | A checklist for preparing for developer interviews | — |
 
+## 📊 GitHub stats
 
-### Profile Views  ![](https://count.getloli.com/get/@Zaheer-zk) </br>  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> </br>
+<div align="center">
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Zaheer-zk&show_icons=true&theme=tokyonight&hide_border=true" alt="Zaheer's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaheer-zk&layout=compact&theme=tokyonight&hide_border=true" alt="Zaheer's most used languages" />
 
-<!-- FOLLOWER-LIST:START -->
+<img src="https://streak-stats.demolab.com/?user=Zaheer-zk&theme=tokyonight&hide_border=true" alt="Zaheer's contribution streak" />
 
-<!-- FOLLOWER-LIST:END -->
+</div>
+
+## 🤝 Connect with me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/zaheerkhan040/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/zkeditofficial)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zaheer__zk)
+[![DEV](https://img.shields.io/badge/DEV-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/codxzaheer)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/17306173/zaheer-khan)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/zaheer-zk)
+[![CodeSandbox](https://img.shields.io/badge/CodeSandbox-151515?style=flat-square&logo=codesandbox&logoColor=white)](https://codesandbox.com/zaheer-zk)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/zaheerzk)
+[![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=flat-square&logo=dribbble&logoColor=white)](https://dribbble.com/zaheerzk)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://fb.com/zafsshekhans.khanza)
+
+</div>
+
+<div align="center">
+
+<sub>Thanks for stopping by — feel free to explore my repositories and say hello. 👋</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=80&section=footer" alt="" width="100%" />
+
+</div>
